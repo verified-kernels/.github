@@ -14,10 +14,10 @@ Aggressive SWAR, SIMD, and bit-level rewrites are hard to trust in databases, co
 
 ## Work With Us
 
-Verified Kernels is the systems-optimization arm of **[Sage Umbrella LLC](https://sageumbrellallc.com)**.
+Verified Kernels is the systems-optimization arm of **[Sage Umbrella LLC](https://sageumbrellallc.com/verified-kernels/)**.
 
 We run **1-week formally-verified hot-path optimization sprints** for Rust and C++ teams (databases, data engines, compilers, ZK/crypto VMs, observability, and low-latency trading):
 - Fixed-fee or performance-gated pricing (pay only when benchmarks hit the target speedup).
 - Deliverables: drop-in PR, reproducible benchmark suite, and a CI-checked Lean 4 equivalence proof.
 
-Reach out at **[sageumbrellallc.com](https://sageumbrellallc.com)**.
+Reach out at **[sageumbrellallc.com/verified-kernels/](https://sageumbrellallc.com/verified-kernels/)**.

@@ -1,6 +1,6 @@
 # Verified Kernels
 
-Hot-path optimization sprints for production codebases in any typed language, plus Python and GPU kernels.
+Hot-path optimization sprints for production codebases and kernels.
 
 ## Lean 4 Verified Kernels (0 `sorryAx`)
 

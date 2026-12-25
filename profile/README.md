@@ -1,10 +1,10 @@
 # Verified Kernels
 
-**Formally verified hot-path optimizations for Rust and C++ infrastructure.**
+**High-impact Rust and C++ hot-path optimizations—backed by Lean 4 equivalence proofs for bit-level kernels and exhaustive bit-exact verification for runtime and memory-layout rewrites.**
 
-Aggressive SWAR, SIMD, and bit-level rewrites are hard to trust in databases, AI inference engines, ad bidders, and trading systems—one missed edge case silently corrupts data. Every kernel we ship backs a real upstream optimization with **reproducible 2x–384x benchmarks** and **machine-checked Lean 4 equivalence proofs** (zero `sorryAx`) or exhaustive bit-exact differential verification.
+Aggressive SWAR, SIMD, and bit-level rewrites are hard to trust in databases, AI inference engines, ad bidders, and trading systems—one missed edge case silently corrupts data. Below are our live upstream PRs split cleanly by verification method.
 
-## Published Lean 4 Proof Receipts
+## Lean 4 Verified Bit-Level Kernels (0 `sorryAx`)
 
 | Kernel | Upstream Production PR | Peak Speedup | Formal Proof |
 |---|---|---:|---|
@@ -12,7 +12,7 @@ Aggressive SWAR, SIMD, and bit-level rewrites are hard to trust in databases, AI
 | [`eth-nibbles-swar`](https://github.com/verified-kernels/eth-nibbles-swar) | Paradigm Ethereum MPT nibbles ([alloy-rs/nybbles #101](https://github.com/alloy-rs/nybbles/pull/101)) | **7.07x** `from_str` / **6.18x** `to_vec` (**23.1x** standalone pack) | 7 Lean 4 theorems over $2^{64}$ / $2^{32}$ inputs, 0 `sorryAx` |
 | [`sqlite-varint-swar`](https://github.com/verified-kernels/sqlite-varint-swar) | Turso / SQLite varint decode, encode & length ([tursodatabase/turso #14272](https://github.com/tursodatabase/turso/pull/14272), 257/257 CI) | **4.73x** read / **4.07x** write (**2.54x** safe Rust) | 8 Lean 4 theorems over $2^{64}$ / $2^{72}$ inputs, 0 `sorryAx` |
 
-## Additional Live Upstream Performance PRs
+## Bit-Exact Runtime & Memory-Layout PRs (Differential Testing & Miri)
 
 | Repository | Optimization | Measured Speedup | Verification |
 |---|---|---:|---|

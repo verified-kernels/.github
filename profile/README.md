@@ -26,8 +26,7 @@ Aggressive SWAR, SIMD, and bit-level rewrites are hard to trust in databases, AI
 
 Verified Kernels is the systems-optimization arm of **[Sage Umbrella LLC](https://sageumbrellallc.com/verified-kernels/)**.
 
-We run **1–2 week value-anchored, formally-verified hot-path optimization sprints** for teams where compute COGS, tail latency, or solver margin directly hits the P&L (AI inference clouds, AdTech RTB & observability, crypto/ZK/trading infrastructure, and logistics/scheduling solvers):
-- Value-anchored or performance-gated pricing (pay only when benchmarks hit the target speedup).
+We run **1–2 week formally-verified hot-path optimization sprints** for Rust and C++ teams (AI inference clouds, AdTech & observability, databases, crypto/ZK/trading infrastructure, and logistics/scheduling solvers):
 - Deliverables: drop-in PR, reproducible benchmark suite, and a CI-checked Lean 4 or bit-exact differential proof.
 
 Reach out at **[sageumbrellallc.com/verified-kernels/](https://sageumbrellallc.com/verified-kernels/)**.

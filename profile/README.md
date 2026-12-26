@@ -13,7 +13,7 @@ Hot-path optimization sprints for production codebases and kernels.
 | **Apache Arrow** | **32x–165x** Parquet & bitmaps | Accelerated bitmap index lookups (formally proved in Lean 4), bulk row-group index reads, and allocation-free delta byte-array skipping. | [#12901](https://github.com/apache/arrow-rs/pull/12901) · [#12908](https://github.com/apache/arrow-rs/pull/12908) · [#12909](https://github.com/apache/arrow-rs/pull/12909) · [Proof](https://github.com/verified-kernels/arrow-select64-swar) |
 | **Turso / SQLite** | **4.7x** read / **4.1x** write | Rewrote variable-length integer decoding to process 8 bytes at once without per-byte branches, formally proved in Lean 4. | [PR #14272](https://github.com/tursodatabase/turso/pull/14272) · [Proof](https://github.com/verified-kernels/sqlite-varint-swar) |
 
-**More verified PRs:** [uuid #940 (3x)](https://github.com/uuid-rs/uuid/pull/940) · [RoaringBitmap #418 (102x)](https://github.com/RoaringBitmap/roaring-rs/pull/418) · [FixedBitSet #155 (384x)](https://github.com/petgraph/fixedbitset/pull/155) · [Tantivy #3376 (3.3x)](https://github.com/quickwit-oss/tantivy/pull/3376) · [Paradigm nybbles #101 (7.1x)](https://github.com/alloy-rs/nybbles/pull/101) ([Lean 4 proof](https://github.com/verified-kernels/eth-nibbles-swar))
+**More verified PRs:** [RoaringBitmap #418 (102x)](https://github.com/RoaringBitmap/roaring-rs/pull/418) · [FixedBitSet #155 (384x)](https://github.com/petgraph/fixedbitset/pull/155) · [Tantivy #3376 (3.3x)](https://github.com/quickwit-oss/tantivy/pull/3376) · [Paradigm nybbles #101 (7.1x)](https://github.com/alloy-rs/nybbles/pull/101) ([Lean 4 proof](https://github.com/verified-kernels/eth-nibbles-swar))
 
 ---
 
